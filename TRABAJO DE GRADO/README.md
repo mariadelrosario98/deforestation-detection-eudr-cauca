@@ -99,10 +99,8 @@ El principal limitante identificado en el proyecto es de naturaleza metodológic
 
 ## Autoría y afiliación
 
-María del Rosario Castro Mantilla
+Maria del Rosario Castro Mantilla
 Maestría en Ciencia de los Datos y Analítica, Universidad EAFIT
 Asesora: Eleonora Dávalos Alvarez
 
-## Citación
 
-Castro Mantilla, M. del R. (2026). *Comparación de Random Forest, CNN y Vision Transformer para detectar deforestación en zonas de aptitud cafetera del Cauca (2020-2023): una aproximación desde la EUDR*. Proyecto de grado, Maestría en Ciencia de los Datos y Analítica, Universidad EAFIT.
